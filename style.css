@@ -1,0 +1,52 @@
+body {
+    background-color: #f7f6f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 450px;
+    overflow: hidden;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 100px 20px;
+}
+
+.image {
+    width: 450px;
+}
+
+.baslik {
+    color: #b76e79;
+    text-align: center;
+}
+
+.aciklama {
+    display: flex;
+    text-align: center;
+}
+
+
+.sepete-ekle {
+    display: flex;
+    justify-content: center;
+    padding: 20px 30px;
+    border-radius: 10px;
+    background-color: #b76e79;
+    color: #fff;
+    border: #fff;
+    margin-bottom: 10px;
+}
+
+.satin-al {
+    display: flex;
+    justify-content: center;
+    padding: 20px 30px;
+    border-radius: 10px;
+    background-color: #f8c8dc;
+    color: #fff;
+    border: #fff;
+}
+
